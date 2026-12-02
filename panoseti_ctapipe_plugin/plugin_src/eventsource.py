@@ -573,8 +573,6 @@ class PanoEventSource(EventSource):
 
         return coincidences
 
-    # Event-building helpers
-
     def build_events_from_coincidences(self, coincidences, telescope_data, telescope_timestamps, module_files=None):
         """Convert coincidence matches back into ctapipe ArrayEventContainer objects."""
         event_count = 0

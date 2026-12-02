@@ -9,6 +9,7 @@ dependencies = [
 	"astropy",
 	"pypff",
 	"pandas",
+	"matplotlib",
 ]
 
 [build-system]

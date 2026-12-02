@@ -61,15 +61,8 @@ def load_pointing_offset_csv(csv_path=None):
         raise
 
 
-def pixel_to_skycoord(
-    pixel_x: float,
-    pixel_y: float,
-    tel_pointing_ra_deg: float,
-    tel_pointing_dec_deg: float,
-    obs_time: Time,
-    focal_length_m: float = 0.46,
-    pixel_size_mm: float = 3.0,
-) -> SkyCoord:
+def pixel_to_skycoord(pixel_x, pixel_y, tel_pointing_ra_deg, tel_pointing_dec_deg,
+    obs_time, focal_length_m = 0.46, pixel_size_mm = 3.0):
     """
     Convert pixel coordinates to sky coordinates (RA/Dec).
 
@@ -140,9 +133,7 @@ def pixel_to_skycoord(
     return source_coord
 
 
-def get_pointing_offset_for_observation(
-    obs_date, tel_id, pointing_offset_df: Optional[pd.DataFrame] = None
-) -> Tuple[Optional[float], Optional[float]]:
+def get_pointing_offset_for_observation(obs_date, tel_id, pointing_offset_df = None):
     """
     Get pointing offset (pixel coordinates) for a specific observation.
 

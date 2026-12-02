@@ -27,9 +27,7 @@ def _gaussian(x, A, mu, sigma):
     return A * np.exp(-((x - mu) ** 2) / (2 * sigma**2))
 
 
-def calculate_pedestal_and_pedvar_robust(
-    data, nsig=5.0, fit_gaussian=True
-) -> Tuple[np.ndarray, np.ndarray]:
+def calculate_pedestal_and_pedvar_robust(data, nsig=5.0, fit_gaussian=True):
     """
     Calculate pedestal and pedestal variance with outlier removal.
 

@@ -18,11 +18,7 @@ __all__ = [
 logger = logging.getLogger(__name__)
 
 
-def rotate_images_after_meridian_flip(
-    data: np.ndarray,
-    meridian_flip_phase: str = "pre",
-    n_pix: int = 32,
-) -> np.ndarray:
+def rotate_images_after_meridian_flip(data, meridian_flip_phase = "pre", n_pix = 32):
     """
     Rotate images by 180° if observation is post-meridian-flip.
 
